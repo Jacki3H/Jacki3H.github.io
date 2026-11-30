@@ -16,10 +16,38 @@ background-color: lightblue;
 .hide {
     display: none;
 }
+body{
+  display:grid;
+  grid: "lmargin main rmargin" auto
+  /0.5fr 5fr 0.5fr;
+  background-color: #C2F4BC;
+  color: #4d3213;
+  
+}
 
+a{ 
+  color: rgb(3, 68, 3);
+  padding: 5px;
+}
+img{
+  padding: 10px;
+}
+p{
+  padding: 5px;
+}
+#middle{
+  grid-area: main;
+}
+#leftmargin{
+  grid-area: lmargin;
+}
+#rightmargin{
+  grid-area: rmargin;
+}
 #disclaimer{
   background-color: red;
   font-size: 1.5rem;
+  color: black;
 }
 #utility-nav ul{
   text-decoration: none;
@@ -27,6 +55,8 @@ background-color: lightblue;
   display: flex;
   justify-content: space-around;
   width: 80%;
+  grid-area: buttons;
+
 }
 #top-bar{
   text-decoration: none;
@@ -35,15 +65,19 @@ background-color: lightblue;
   justify-content: space-around;
   
 }
+#top-bar{
+  background-color: #0F7929;
+}
 .menu-item a{
   text-decoration: none;
   list-style-type: none;
   padding: 5px;
-  background-color: #35f2d9;
+  background-color: #0F7929;
   border-radius: 5px;
+ color: #241708;
 }
 .menu-item a:hover{
-  background-color: #f2e8cf;
+  background-color: #C2F4BC;
   color: #bc4749;
 }
 .submenu {
@@ -66,3 +100,44 @@ background-color: lightblue;
   list-style-type: none;
 }
 
+.news{
+  display: grid;
+  grid: 
+  "news&updates news&updates news&updates" 0.25fr
+  "news1 news2 n"
+}
+
+.grid{
+  display:grid;
+  grid: 
+  "logo buttons" auto
+  /1fr 3fr;
+}
+
+#branding{
+  grid-area: logo;
+  width: 50%;
+}
+.cardgrid{
+  display: grid;
+  grid:
+  "news news news" 
+  "card1 card2 card3" auto
+  "card4 card5 card6"
+  /1fr 1fr 1fr;
+}
+#card1 {grid-area: card1;}
+#card2 {grid-area: card2;}
+#card3 {grid-area: card3;}
+#card4 {grid-area: card4;}
+#card5 {grid-area: card5;}
+#card6 {grid-area: card6;}
+#news {grid-area: news;}
+
+.card{ 
+  border: 2px green solid;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+  width: auto;
+}
