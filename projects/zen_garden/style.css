@@ -27,7 +27,7 @@ background-color: lightblue;
     display: none;
 }
 body{
-  display:grid;
+  display: grid;
   grid: "lmargin main rmargin" auto
   /0.5fr 5fr 0.5fr;
   background-color: #C2F4BC;
@@ -38,7 +38,6 @@ body{
   background-attachment: fixed;
   min-height: 100vh;
   width: 100vw;
-  background-width: 100vh;
   font-family: "Fredoka", sans-serif;
   font-size: 1.1rem;
 }
@@ -48,7 +47,7 @@ h1, h2, h3, h4{
 }
 
 a{ 
-  color: rgb(3, 68, 3);
+  color: #;
   padding: 5px;
 }
 img{
@@ -67,18 +66,24 @@ p{
 #rightmargin{
   grid-area: rmargin;
 }
-#disclaimer{
+#disclaimer {
   background-color: #b30c4e;
   font-size: 1.5rem;
   color: black;
-  width: 100vw;
+  width: 100%;
+}
+#disclaimer a {
+  background-color: #b30c4e;
+  font-size: 1.5rem;
+  color: rgb(2, 32, 12);
+  width: 100%;
 }
 #utility-nav ul{
   text-decoration: none;
   list-style-type: none;
   display: flex;
   justify-content: space-around;
-  width: 80vw;
+  width: 80%;
   grid-area: buttons;
 
 }
@@ -88,7 +93,7 @@ p{
   display: flex;
   justify-content: space-around;
   background-color: #0F7929;
-  width: 100vw;
+  width: 100%;
 }
 
 .menu-item a{
@@ -132,17 +137,11 @@ p{
   "news1 news2 n"
 }
 
-.grid{
-  display:grid;
-  grid: 
-  "logo buttons" auto
-  /1fr 3fr;
-}
+
 
 #branding{
   grid-area: logo;
   width: 20%;
-  width: 50vw;
   display:flex; 
   justify-content: center;
   padding: 10px;
@@ -151,10 +150,10 @@ p{
 #hero-image{
   width: 100px;
 }
-.cardgrid{
+#news{
   display: grid;
   grid:
-  "news news news" 
+  "newss newss newss" 
   "card1 card2 card3" auto
   "card4 card5 card6"
   /1fr 1fr 1fr;
@@ -165,7 +164,7 @@ p{
 #card4 {grid-area: card4;}
 #card5 {grid-area: card5;}
 #card6 {grid-area: card6;}
-#news {grid-area: news;}
+#news {grid-area: newss;}
 
 .card{ 
   border: 2px green solid;
