@@ -47,7 +47,7 @@ h1, h2, h3, h4{
 }
 
 a{ 
-  color: #;
+  color: #043611;
   padding: 5px;
 }
 img{
@@ -71,6 +71,14 @@ p{
   font-size: 1.5rem;
   color: black;
   width: 100%;
+  content: "zoom out"
+}
+#disclaimer::before {
+  background-color: #b30c4e;
+  font-size: 1.5rem;
+  color: black;
+  width: 100%;
+  content: "ZOOM OUT ZOOM OUT ZOOM OUT ZOOM OUT ZOOM OUT OR ELSE IT'S COMMAND - ON MAC DO IT NOW"
 }
 #disclaimer a {
   background-color: #b30c4e;
@@ -105,7 +113,6 @@ p{
  color: #241708;
 }
 
-
 .menu-item a:hover{
   background-color: #C2F4BC;
   color: #bc4749;
@@ -130,15 +137,6 @@ p{
   list-style-type: none;
 }
 
-.news{
-  display: grid;
-  grid: 
-  "news&updates news&updates news&updates" 0.25fr
-  "news1 news2 n"
-}
-
-
-
 #branding{
   grid-area: logo;
   width: 20%;
@@ -147,15 +145,13 @@ p{
   padding: 10px;
 }
 
-#hero-image{
-  width: 100px;
-}
+
 #news{
   display: grid;
   grid:
   "newss newss newss" 
   "card1 card2 card3" auto
-  "card4 card5 card6"
+  "card4 card5 card6" auto
   /1fr 1fr 1fr;
 }
 #card1 {grid-area: card1;}
@@ -164,7 +160,7 @@ p{
 #card4 {grid-area: card4;}
 #card5 {grid-area: card5;}
 #card6 {grid-area: card6;}
-#news {grid-area: newss;}
+#newss {grid-area: newss;}
 
 .card{ 
   border: 2px green solid;
@@ -173,4 +169,25 @@ p{
   padding: 10px;
   width: auto;
 }
+
+#quick-links{
+display: grid;
+  grid:
+  "quick-links-heading quick-links-heading quick-links-heading quick-links-heading" 
+  "link1 link2 link3 link4" auto
+  "link5 link6 link7 link8" auto
+  "link9 link10 link11 blank" auto
+  /1fr 1fr 1fr 1fr;
+}
+#link1{grid-area: link1}
+#link2{grid-area: link2}
+#link3{grid-area: link3}
+#link4{grid-area: link4}
+#link5{grid-area: link5}
+#link6{grid-area: link6}
+#link7{grid-area: link7}
+#link8{grid-area: link8}
+#link9{grid-area: link9}
+#link10{grid-area: link10}
+#link11{grid-area: link11}
 
