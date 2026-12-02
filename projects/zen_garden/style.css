@@ -15,6 +15,14 @@ background-color: lightblue;
 
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
 
+@keyframes bounce {
+  0% { transform: translateY(0rem); }
+  0% { transform: translateX(0rem); }
+  50% { transform: translateX(10rem); }
+  100% { transform: translateY(0.5rem); }
+  100% { transform: translateX(-10rem); }
+}
+
 
 .fredoka {
   font-family: "Fredoka", sans-serif;
@@ -27,12 +35,9 @@ background-color: lightblue;
     display: none;
 }
 body{
-  display: grid;
-  grid: "lmargin main rmargin" auto
-  /0.5fr 5fr 0.5fr;
   background-color: #C2F4BC;
   color: #4d3213;
-  background-image: url('images/background.png'); 
+  background-image: url('images/background.PNG'); 
   background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;
@@ -40,6 +45,12 @@ body{
   width: 100vw;
   font-family: "Fredoka", sans-serif;
   font-size: 1.1rem;
+}
+
+.big-grid{
+  display: grid;
+  grid: "lmargin main rmargin" auto
+  /1fr 5fr 1fr;
 }
 
 h1, h2, h3, h4{
@@ -85,6 +96,11 @@ p{
   font-size: 1.5rem;
   color: rgb(2, 32, 12);
   width: 100%;
+  display:flex;
+  justify-content: center;
+}
+#disclaimer:hover{
+  animation: bounce 0.4s infinite alternate;
 }
 #utility-nav ul{
   text-decoration: none;
@@ -140,11 +156,8 @@ p{
 #branding{
   grid-area: logo;
   width: 20%;
-  display:flex; 
-  justify-content: center;
   padding: 10px;
 }
-
 
 #news{
   display: grid;
@@ -179,15 +192,24 @@ display: grid;
   "link9 link10 link11 blank" auto
   /1fr 1fr 1fr 1fr;
 }
-#link1{grid-area: link1}
-#link2{grid-area: link2}
-#link3{grid-area: link3}
-#link4{grid-area: link4}
-#link5{grid-area: link5}
+#link1{grid-area: link1;}
+#link2{grid-area: link2;}
+#link3{grid-area: link3;}
+#link4{grid-area: link4;}
+#link5{grid-area: link5;}
 #link6{grid-area: link6}
 #link7{grid-area: link7}
 #link8{grid-area: link8}
 #link9{grid-area: link9}
 #link10{grid-area: link10}
 #link11{grid-area: link11}
+
+#site-footer {
+  background-color: #0F7929;
+  color: white;
+}
+#site-footer a {
+  
+  color: white;
+}
 
