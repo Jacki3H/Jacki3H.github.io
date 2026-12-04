@@ -14,6 +14,8 @@ background-color: lightblue;
 */
 
 /* Applies to everything*/
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+
 :root{
   --color-dark: #0F7929;
   --color-light: #C2F4BC;
@@ -22,7 +24,6 @@ background-color: lightblue;
   --pop-color: #b30c4e;
   --pop-color-links: #780030;
 }
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
 
 @keyframes bounce {
   0% { transform: translateY(0rem); }
