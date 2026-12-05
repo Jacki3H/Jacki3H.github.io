@@ -5,11 +5,7 @@
 
   All of your CSS goes in this file.
 
-#disclaimer::before{
-content: "hello";
-display:block;
-border-radius:50%;
-background-color: lightblue;
+
 }
 */
 
@@ -21,7 +17,7 @@ background-color: lightblue;
   --color-light: #C2F4BC;
   --main-text-color: #49270e;
   --dark-main-text-color: #1F1005;
-  --link-color: #0c4014;
+  --link-color: #064d10;
   --pop-color: #b30c4e;
   --pop-color-links: #780030;
 }
@@ -193,7 +189,9 @@ strong{
   display: flex;
   justify-content: center;
 }
-
+.button{
+  color: var(--pop-color-links);
+}
 /* news */
 .card-list{
   display: grid;
