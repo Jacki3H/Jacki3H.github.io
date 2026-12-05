@@ -17,10 +17,10 @@ background-color: lightblue;
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
 
 :root{
-  --color-dark: #10872e;
+  --color-dark: #408E3E;
   --color-light: #C2F4BC;
-  --main-text-color: #1b0d04;
-  --link-color: #1b0d04;
+  --main-text-color: #1F1005;
+  --link-color: #1F1005;
   --pop-color: #b30c4e;
   --pop-color-links: #780030;
 }
