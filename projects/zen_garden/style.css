@@ -138,15 +138,17 @@ strong{
   grid-area: buttons;
 
 }
-.top-bar{
+#utility-nav{
   text-decoration: none;
   list-style-type: none;
   display: flex;
   justify-content: space-around;
-  background-color: var(--color-dark);
+  
   width: 100%;
 }
-
+.top-bar{
+ background-color: var(--color-dark);
+}
 .menu-item a{
   text-decoration: none;
   list-style-type: none;
