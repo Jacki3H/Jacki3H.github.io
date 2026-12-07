@@ -322,3 +322,141 @@ button{
 #footer-nav{
   grid-area: links;
 }
+
+/* Media Queries */
+@media (max-width: 600px) {
+  #disclaimer{
+    width: 97vw;
+  }
+  #disclaimer::before{
+    padding: 5px;
+    content: "Stop using a phone it is way better on a laptop. The background is also broken on a phone so beware!!!"
+    
+  }
+  body{
+    font-size: 1rem;
+    background-image: url('images/background.PNG'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    width: 100vw;
+
+  }
+  .big-grid{
+  display: grid;
+  grid: "lmargin main rmargin" auto
+  /0fr 5fr 0fr;
+}
+
+  .hero-image{
+    width: 97vw;
+  }
+  h1, h2, h3, h4{
+  font-weight: 600;
+}
+h3 a{
+  font-size: 1rem;
+}
+#utility-nav{
+  display: flex;
+  flex-direction: column;
+}
+/*
+#utility-nav{
+  display:grid;
+  grid:
+  "item1 item2" auto
+  "item3 item4" auto
+  "item5 item6" auto
+  /1fr 1fr;
+}
+#item1{grid-area: item1;}
+#item2{grid-area: item2;}
+#item3{grid-area: item3;}
+#item4{grid-area: item4;}
+#item5{grid-area: item5;}
+#item6{grid-area: item6;}
+*/
+#utility-nav ul{
+  text-decoration: none;
+  list-style-type: none;
+}
+#utility-nav a{
+ background-color: transparent;
+ margin: 40px;
+}
+.menu-item a{
+  text-decoration: none;
+  list-style-type: none;
+  padding: 5px;
+  margin: 20px;
+}
+#branding img{
+  width: 80vw;
+}
+.top-bar{
+  width: 97vw;
+}
+#main-nav{
+  display: grid;
+  grid: 
+  "menu-item1 menu-item2" auto
+  "menu-item3 menu-item4" auto
+  "menu-item5 blank" auto
+  /1fr 1fr;
+}
+#menu-item1{grid-area: menu-item1;}
+#menu-item2{grid-area: menu-item2;}
+#menu-item3{grid-area: menu-item3;}
+#menu-item4{grid-area: menu-item4;}
+#menu-item5{grid-area: menu-item5;}
+
+  .card-list{
+  display: grid;
+  grid:
+  "newss" auto 
+  "card1" auto
+  "card2" auto
+  "card3" auto
+  "card4" auto
+  "card5" auto
+  "card6" auto
+  /1fr;
+}
+.card{
+  width: 80vw;
+}
+#card-image1, #card-image2, #card-image3, #card-image4, #card-image5, #card-image6{
+  width: 78vw;
+  height: 78vw;
+}
+.quick-link-list{
+display: grid;
+  grid:
+  "quick-links-heading quick-links-heading" auto
+  "link1 link2" auto
+  "link3 link4" auto
+  "link5 link6" auto
+  "link7 link8" auto
+  "link9 link10" auto
+  "link11 blank" auto
+  /1fr 1fr;
+  width: 85%;
+  margin: 0px;
+}
+#link1, #link2, #link3, #link4, #link5, #link6, #link7, #link8, #link9, #link10, #link11{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+.quick-link-list img{
+  width: 35%;
+}
+#footer-grid{
+ display: flex;
+  flex-direction: column;  
+}
+
+}
