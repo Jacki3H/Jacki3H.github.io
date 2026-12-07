@@ -11,6 +11,7 @@
 
 /* Applies to everything*/
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 
 :root{
   --color-dark: #408E3E;
@@ -39,19 +40,27 @@
 }
 
 .fredoka {
-  font-family: "Fredoka", sans-serif;
+  font-family: 'Fredoka', 'Nunito', 'Quicksand', 'Varela Round', 'Arial Rounded MT Bold', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   font-optical-sizing: auto;
   font-weight:400;
   font-style: normal;
   
 }
+
+.archivo-black {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: 1rem;
+}
+
 .hide {
     display: none;
 }
+
 body{
   background-color: var(--color-light);
   color: var(--main-text-color);
-  background-image: url('images/background.PNG'); 
+  background-image: url('images/background.PNG'); /* drawn by me, same with favicon */
   background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;
@@ -106,10 +115,11 @@ strong{
 /*disclaimer stuff*/
 #disclaimer {
   background-color: var(--pop-color);
-  font-size: 1.5rem;
   color: white;
   width: 100%;
-  content: "zoom out"
+  font-family: "Archivo Black", "Arial Black", Impact, system-ui,"Segoe UI", sans-serif;
+  padding: 5px;
+  margin-bottom: 15px;
 }
 #disclaimer::before {
   background-color: var(--pop-color);
@@ -143,7 +153,6 @@ strong{
   list-style-type: none;
   display: flex;
   justify-content: space-around;
-  
   width: 100%;
 }
 .top-bar{
@@ -325,12 +334,10 @@ button{
 
 /* Media Queries */
 @media (max-width: 600px) {
-  #disclaimer{
-    width: 97vw;
-  }
+
   #disclaimer::before{
     padding: 5px;
-    content: "Stop using a phone it is way better on a laptop. The background is also broken on a phone so beware!!!"
+    content: "Stop using a phone it is way better on a laptop. The background is also broken on a phone so beware!!! Why are the descenders dissapearing??? "
     
   }
   body{
@@ -349,27 +356,24 @@ button{
   /0fr 5fr 0fr;
 }
 
-  .hero-image{
-    width: 97vw;
-  }
-  h1, h2, h3, h4{
-  font-weight: 600;
+.hero-image{
+  width: 97vw;
+}
+h1, h2, h3, h4{
+font-weight: 600;
 }
 h3 a{
   font-size: 1rem;
 }
-#utility-nav{
-  display: flex;
-  flex-direction: column;
-}
-/*
-#utility-nav{
+
+
+#utility-nav ul{
   display:grid;
   grid:
-  "item1 item2" auto
-  "item3 item4" auto
-  "item5 item6" auto
-  /1fr 1fr;
+  "item1 item2 item3" auto
+  "item4 item5 item6" auto
+  /1fr 1fr 1fr;
+  width: 100%;
 }
 #item1{grid-area: item1;}
 #item2{grid-area: item2;}
@@ -377,14 +381,16 @@ h3 a{
 #item4{grid-area: item4;}
 #item5{grid-area: item5;}
 #item6{grid-area: item6;}
-*/
+
 #utility-nav ul{
   text-decoration: none;
   list-style-type: none;
 }
 #utility-nav a{
  background-color: transparent;
- margin: 40px;
+}
+#utility-nav li{
+  margin-top: 10px;
 }
 .menu-item a{
   text-decoration: none;
@@ -395,23 +401,30 @@ h3 a{
 #branding img{
   width: 80vw;
 }
-.top-bar{
-  width: 97vw;
-}
-#main-nav{
+
+
+
+
+#main-nav ul{
   display: grid;
   grid: 
   "menu-item1 menu-item2" auto
   "menu-item3 menu-item4" auto
-  "menu-item5 blank" auto
+  "menu-item5 menu-item5" auto
   /1fr 1fr;
 }
 #menu-item1{grid-area: menu-item1;}
 #menu-item2{grid-area: menu-item2;}
 #menu-item3{grid-area: menu-item3;}
-#menu-item4{grid-area: menu-item4;}
-#menu-item5{grid-area: menu-item5;}
+#menu-item4{grid-area: menu-item5;}
+#menu-item5{grid-area: menu-item4;}
 
+#main-nav .submenu{
+  display:none;
+}
+#main-nav li{
+  margin: 10px;
+}
   .card-list{
   display: grid;
   grid:
