@@ -1,76 +1,132 @@
                         
-        
-    body{
-    background-color:#a7c957;
-    text-align: center;
-    color: #105d2c;
-    font-family:Georgia, serif; 
-    }
-    
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
 
-    h2{
-    color:#bc4749; text-align: center;
-    }
-        button{
-            background-color:#bc4749;
-            border-radius: 10px;
-            border-color: #bc4749;
+@keyframes clickme {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.07); }
+}
 
-        }
-    a{
+.fredoka {
+  font-family: 'Fredoka', 'Nunito', 'Quicksand', 'Varela Round', 'Arial Rounded MT Bold', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-optical-sizing: auto;
+  font-weight:400;
+  font-style: normal;
+}
 
-    color: #bc4749;
-    }  
+:root{
+  --color-dark: #386641;
+  --color-light-green: #C2F4BC;
+  --color-light-white: #f2e8cf;
+  --main-text-color: #49270e;
+  --dark-main-text-color: #1F1005;
+  --link-color: #064d10;
+  --pop-color: #a80b4a;
+  --pop-color-links: #780030;
+}
+
+body{
+background-color: var(--color-light);
+color: var(--main-text-color);
+background-image: url('images/frog-background.PNG'); /* drawn by me, same with favicon */
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+min-height: 100vh;
+width: 100vw;
+font-family: "Fredoka", sans-serif;
+font-size: 1.3rem;
+font-weight: 400;
+
+display: grid;
+grid: 
+"lmargin middle rmargin" auto
+"footer footer footer" auto
+/1.2fr 5fr 1.2fr;
+}
+.middle{
+grid-area: middle;
+}    
+footer{
+grid-area: footer;
+background-color: var(--color-dark);
+}
+h2{
+color:var(--pop-color); text-align: center;
+}
+
+button{
+    background-color:var(--pop-color);
+    border-radius: 10px;
+    border-color:var(--pop-color);
+}
+
    
-    .bar{
-        background-color:#386641 ;
-        color: #f2e8cf;
-        padding: 10px;
-        border-radius: 10px;
-        width: 100%;
-        margin-bottom: 10px;
-    }
+a{
+color:var(--pop-color);
+}  
 
-    .box{
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        background-color:#f2e8cf;
-        padding: 10px;
-        border-radius: 10px;
-        margin-top: 10px;
-        margin-bottom: 10px;
-    }
+.top-bar{
+background-color:var(--color-dark);
+color: var(--color-light-white);
+padding: 10px;
+border-radius: 10px;
+width: 100%;
+margin-bottom: 10px;
+display: flex;
+justify-content: center;
+}
 
-  
-    .special_link{
-    text-decoration:none;
+.box{
+display: flex;
+justify-content: center;
+align-items: center;
+background-color:var(--color-light-white);
+padding: 10px;
+border-radius: 10px;
+margin-top: 10px;
+margin-bottom: 10px;
+}
+
+
+.special_link{
+text-decoration:none;
+display: flex;
+justify-content: space-around;
+color:var(--pop-color);
+background-color:var(--color-light-white);
+padding: 10px;
+border-radius: 8%;
+}
+.special_link:hover{
+background-color: var(--color-dark);
+color:var(--color-light-white);
+animation: clickme 0.4s infinite alternate; 
+}
+.navigation_list{
+list-style:none;
+margin:0px;
+padding:0px;
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+width:60vw;
+text-align: center;
+text-decoration: none;
+
+}
+
+#nav_box{
     display: flex;
-    justify-content: space-around;
-    color: #bc4749;
-    background-color:#f2e8cf;
-    padding: 10px;
-    border-radius: 8%;
-    }
-    .special_link:hover{
-        background-color: #386641;
-        color: #f2e8cf;
-    }
-    .navigation_list{
-        list-style:none;
-        margin:0px;
-        padding:0px;
-        display: flex;
-        flex-direction: row;
-        justify-content: space-around;
-        width:60%;
-        text-align: center;
-        text-decoration: none;
+    justify-content: center;
+}
 
-        }
+.flowers{
+color: var(--pop-color);
+}
 
-        #nav_box{
-            display: flex;
-            justify-content: center;
+.hide_footer{
+    color: var(--color-dark);
+    font-size: 0.5rem;
+}
 
-        }
+
